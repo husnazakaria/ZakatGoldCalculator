@@ -1,0 +1,16 @@
+<resources>
+    <color name="colorPrimary">#B8860B</color>
+    <color name="colorPrimaryVariant">#FFD700</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="background">#FFF8E1</color>
+    <color name="textColor">#000000</color>
+    <color name="colorPrimaryLight">#FFECB3</color>
+    <color name="softColor">#FFDAB9</color>
+    <color name="black">#000000</color>
+    <color name="selectedColor">#BDE6FF</color>
+    <color name="goldSelected">#FFD700</color>
+    <color name="goldUnselected">#FFF59D</color>
+    <color name="orangeSelected">#FF8C00</color>
+    <color name="orangeUnselected">#FFE0B2</color>
+
+</resources>

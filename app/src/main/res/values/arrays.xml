@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="gold_type">
+        <item>@string/gold_type_keep</item>
+        <item>@string/gold_type_wear</item>
+    </string-array>
+</resources>

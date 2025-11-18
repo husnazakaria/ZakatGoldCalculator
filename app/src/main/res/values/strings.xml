@@ -1,0 +1,46 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Zakat Gold Calculator</string>
+    <string name="txt_view">How Much Gold Do You Own? (g)</string>
+    <string name="app_website">https://github.com/husnazakaria/ZakatGoldCalculator.git</string>
+    <!-- Section Titles -->
+    <string name="title_weight">Enter Gold Weight (grams)</string>
+    <string name="title_value">Enter Gold Price per Gram (RM)</string>
+
+    <!-- Input Hints -->
+    <string name="hint_weight">Gold Weight (grams)</string>
+    <string name="hint_value">Gold Price per Gram (RM)</string>
+
+    <!-- Gold Type -->
+    <string name="gold_type_label">Select Gold Type</string>
+    <string name="gold_type_keep">Keep</string>
+    <string name="gold_type_wear">Wear</string>
+
+    <string-array name="gold_type_array">
+        <item>Keep</item>
+        <item>Wear</item>
+    </string-array>
+
+    <!-- Buttons -->
+    <string name="btnCalculate">Calculate</string>
+    <string name="btnReset">Reset</string>
+
+    <!-- Result Defaults -->
+    <string name="GoldMinusX">Gold Weight Minus X: 0.00 g</string>
+    <string name="ZakatPayable">Zakat Payable: RM 0.00</string>
+    <string name="TotalZakat">Total Zakat: RM 0.00</string>
+
+    <!-- About Page -->
+    <string name="my_toolbar">About</string>
+    <string name="about_content">
+        Developers:\n
+        Husna Binti Zakaria\n
+        2023885266\n
+        RCDCS2405A\n
+        CDCS240\n
+        \n© 2025 husnazakariaZGC\n
+        Visit our GitHub:\n
+        https://github.com/husnazakaria/ZakatGoldCalculator.git
+    </string>
+
+</resources>
